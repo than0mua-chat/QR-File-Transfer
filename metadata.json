@@ -1,0 +1,10 @@
+{
+  "name": "QR File Transfer",
+  "description": "An offline, secure file transfer application using animated QR codes.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
